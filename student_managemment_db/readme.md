@@ -1,1 +1,3 @@
-Student management data base system
+Students management data base system
+
+Table stucture:
